@@ -1,5 +1,5 @@
 {
-	"name": "shubh-meet",
+	"name": "meet-teams",
 	"version": "1.0.0",
 	"description": "Modern video conferencing application with Microsoft Teams-inspired design",
 	"private": true,
@@ -30,7 +30,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/your-username/shubh-meet.git"
+		"url": "git+https://github.com/makeithappen-c/meet-teams.git"
 	},
 	"keywords": [
 		"video-conference",
@@ -46,7 +46,7 @@
 	"author": "Shubhank Kulshrestha",
 	"license": "ISC",
 	"bugs": {
-		"url": "https://github.com/your-username/shubh-meet/issues"
+		"url": "https://github.com/makeithappen-c/meet-teams/issues"
 	},
-	"homepage": "https://github.com/your-username/shubh-meet#readme"
+	"homepage": "https://github.com/makeithappen-c/meet-teams#readme"
 }

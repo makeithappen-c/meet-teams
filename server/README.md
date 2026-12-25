@@ -1,6 +1,6 @@
-# Shubh Meet - Backend Server
+# Team Meet - Backend Server
 
-A robust backend server for Shubh Meet video conferencing application built with Express.js, Socket.IO, MongoDB, and WebRTC.
+A robust backend server for Team Meet video conferencing application built with Express.js, Socket.IO, MongoDB, and WebRTC.
 
 ## 🚀 Features
 
@@ -160,7 +160,7 @@ This project is licensed under the ISC License.
 4. Push to the branch
 5. Create a Pull Request
 
-# Shubh Meet Backend Deployment
+# Team Meet Backend Deployment
 
 ## Environment Variables Required
 

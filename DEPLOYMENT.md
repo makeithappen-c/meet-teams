@@ -1,4 +1,4 @@
-# 🚀 Shubh Meet Deployment Guide
+# 🚀 Team Meet Deployment Guide
 
 ## Overview
 This guide will help you deploy your video conferencing app to production using:
@@ -23,7 +23,7 @@ This guide will help you deploy your video conferencing app to production using:
 2. **Create a Cluster**
    - Choose "Build a Database" → "Shared" (Free)
    - Select your preferred cloud provider and region
-   - Name your cluster (e.g., "shubh-meet-cluster")
+   - Name your cluster (e.g., "meet-teams-cluster")
 
 3. **Create Database User**
    - Go to "Database Access"
@@ -44,7 +44,7 @@ This guide will help you deploy your video conferencing app to production using:
    - Choose "Connect your application"
    - Copy the connection string (it looks like):
    ```
-   mongodb+srv://shubhmeet-user:<password>@shubh-meet-cluster.xyz.mongodb.net/?retryWrites=true&w=majority
+   mongodb+srv://shubhmeet-user:<password>@meet-teams-cluster.xyz.mongodb.net/?retryWrites=true&w=majority
    ```
    - Replace `<password>` with your actual password
 
@@ -71,7 +71,7 @@ This guide will help you deploy your video conferencing app to production using:
    ```bash
    NODE_ENV=production
    PORT=4001
-   MONGO_URL=mongodb+srv://shubhmeet-user:YOUR_PASSWORD@shubh-meet-cluster.xyz.mongodb.net/shubhmeet?retryWrites=true&w=majority
+   MONGO_URL=mongodb+srv://shubhmeet-user:YOUR_PASSWORD@meet-teams-cluster.xyz.mongodb.net/shubhmeet?retryWrites=true&w=majority
    JWT_SECRET=generate-a-random-32-character-string-here
    FRONTEND_URL=https://your-app-name.netlify.app
    ```
@@ -130,7 +130,7 @@ This guide will help you deploy your video conferencing app to production using:
 
 1. **Test Backend**
    - Visit: `https://your-railway-app.up.railway.app/api/health`
-   - Should return: `{"status":"OK","message":"Shubh Meet Backend Server is running"}`
+   - Should return: `{"status":"OK","message":"Team Meet Backend Server is running"}`
 
 2. **Test Frontend**
    - Visit: `https://your-app-name.netlify.app`

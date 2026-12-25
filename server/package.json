@@ -1,7 +1,7 @@
 {
-  "name": "shubh-meet-backend",
+  "name": "meet-teams-backend",
   "version": "1.0.0",
-  "description": "Backend server for Shubh Meet - Video conferencing application",
+  "description": "Backend server for Team Meet - Video conferencing application",
   "main": "app.js",
   "scripts": {
     "start": "NODE_ENV=production node app.js",

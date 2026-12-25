@@ -1,6 +1,6 @@
-# Shubh Meet - Frontend
+# Team Meet - Frontend
 
-A modern, responsive React frontend for Shubh Meet video conferencing application with Microsoft Teams-inspired design.
+A modern, responsive React frontend for Team Meet video conferencing application with Microsoft Teams-inspired design.
 
 ## 🚀 Features
 

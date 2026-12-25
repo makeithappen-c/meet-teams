@@ -1,7 +1,7 @@
 {
-  "name": "shubh-meet-frontend",
+  "name": "meet-teams-frontend",
   "version": "1.0.0",
-  "description": "Frontend for Shubh Meet - Modern video conferencing application",
+  "description": "Frontend for Team Meet - Modern video conferencing application",
   "main": "index.js",
   "dependencies": {
     "@material-ui/core": "^4.9.7",
