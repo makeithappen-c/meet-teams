@@ -273,5 +273,3 @@ If you encounter any issues or have questions:
 - React and Express.js communities
 
 ---
-
-**Made with ❤️ by Shubhank Kulshrestha**
